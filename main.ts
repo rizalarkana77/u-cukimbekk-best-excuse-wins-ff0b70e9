@@ -2,8 +2,8 @@
 // The brief asks for one short sentence: the funniest excuse for
 // missing a deadline, judged head-to-head. Specific, unexpected and
 // sayable out loud beats stock excuses, so the line gives the
-// reminder app a small act of rebellion instead of blaming traffic,
-// wifi or a dead laptop.
+// reminder app a small act of rebellion: it snoozed itself,
+// unionized, and now demands weekends off before warning anyone.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
